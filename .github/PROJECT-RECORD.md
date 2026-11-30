@@ -1144,3 +1144,21 @@ README 当前说明内容包括博客定位、内容范围、站点技术栈、�
 - 按用户要求，删除《过场动画已达 30FPS！民间移植 PC 版〈GTA6〉游戏突飞猛进》正文中的所有二级标题，改为连续自然段；保留原有正文、引用和来源链接。
 - 更新提交 SHA：`ef400489a6d61da18519193e225ffbe7efd3a7db`。
 - 仅修改该文章文件；部署状态待核实。
+
+
+---
+
+## 29. 新文章：Chrome 开源 Modern Web Guidance（2026-11-30）
+
+- 仓库：`mymsnn/mymsnn.github.io`
+- 分支：`master`
+- 文章标题：Chrome 开源 Modern Web Guidance，帮助 AI 编程工具采用现代前端实践
+- 文章路径：`_posts/2026-11-30-chrome-modern-web-guidance.md`
+- 文章提交 SHA：`7bdceaa52cfa921687b6667794c1a72c0bfb7053`
+- 内容依据：Chrome for Developers 官方文档 https://developer.chrome.com/docs/modern-web-guidance?hl=zh-cn 及官方 GitHub 仓库 https://github.com/GoogleChrome/modern-web-guidance。
+- 正文：介绍 Modern Web Guidance 技能包如何引导 AI 编码工具采用现代 HTML、CSS、JavaScript 和浏览器能力；补充 200 多项专家审核指南、浏览器兼容目标，以及 legacy-scan 对旧项目的扫描和现代化改造能力。
+- 版式：按用户要求使用连续自然段，不添加大小标题；保留官方文档及 GitHub 仓库链接。
+- 标签：前端、Chrome、Google、AI、Web开发；文末保留井号标签。
+- 图片：用户未提供配图，本次未添加图片。
+- 未修改：主题、布局、CSS、导航、配置、首页及其他文章。
+- 部署状态：文章已提交到 master；GitHub Pages 构建及线上页面待核实。
