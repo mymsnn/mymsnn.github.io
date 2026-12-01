@@ -1206,3 +1206,31 @@ README 当前说明内容包括博客定位、内容范围、站点技术栈、�
 - 代码提交 SHA：`bb5a7e5ffb4f69802ad7de0fbc06dd3a5950256e`。
 - 本条项目记录提交：待核实。
 - 部署状态：已推送到 `master`；GitHub Pages 构建及线上交互待核实。
+
+
+---
+
+## 32. 新文章：英伟达发布太空数据中心，与 SpaceX 合作设计轨道计算系统（2026-12-01）
+
+- 发布目标：My MSnN（Jekyll）与 134688.xyz（Astro）两个博客。
+- My MSnN 仓库：`mymsnn/mymsnn.github.io`，分支：`master`。
+- My MSnN 文章路径：`_posts/2026-12-01-nvidia-spacex-space-computing.md`。
+- My MSnN 文章提交 SHA：`218555f8fd02b4c8a3ea9b811ad3ae0779d3612c`。
+- Astro 仓库：`myogg/astro`，分支：`main`。
+- Astro 文章路径：`src/content/post/2026-12-01-nvidia-spacex-space-computing.md`。
+- Astro 文章提交 SHA：`7dab405bcdfe5c9d3eb28e9bfc2b09fd27861c82`。
+- 图片：使用用户提供的图床地址 `https://i.134688.xyz/file/1796133334477_IMG_20261201_215424_347.webp`，已在两个版本的正文开头嵌入；Astro Front Matter 的 image 字段也指向该图片。
+- 官方来源：NVIDIA Newsroom，https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex 。
+- 内容依据：用户提供的中文稿；发布时核对了 NVIDIA 2026-12-01 官方公告。正文保留用户提供的主要信息和表述，未扩写未提供的技术细节。
+- 未修改：My MSnN 的主题、布局、CSS、导航、配置及其他文章；Astro 的主题、布局、组件和其他文章。
+- 部署状态：两篇文章已分别提交到指定分支；GitHub Pages / Cloudflare Pages 构建结果及两个网站的线上显示均待核实。
+
+### 发布正文
+
+英伟达发布面向太空数据中心的计算平台。平台的核心是英伟达与 SpaceX 共同设计的 Kyber Galaxy 系统，基于 Vera Rubin NVL72，体积为地面版本的三分之一。
+
+英伟达称，该系统计划搭载 SpaceX 的太阳能卫星进入近地轨道，用于处理卫星观测数据，并承接来自地面的 AI 推理任务。
+
+🔗 [NVIDIA Newsroom](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex)
+
+图片：`https://i.134688.xyz/file/1796133334477_IMG_20261201_215424_347.webp`
