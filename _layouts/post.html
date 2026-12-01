@@ -48,5 +48,15 @@ layout: default
     {% include navlinks.html %}
   </div>
 
+  <script>
+    (function () {
+      var title = document.querySelector('.post-header .post-title');
+      if (!title) return;
+      title.addEventListener('click', function () {
+        title.classList.add('is-title-active');
+      });
+    })();
+  </script>
+
   <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
 </article>

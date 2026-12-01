@@ -363,3 +363,24 @@ hr {
   outline: 2px solid #b45f53;
   outline-offset: 4px;
 }
+
+
+/* Article title: show one accent line beneath the complete heading after click */
+.post-header .post-title {
+  position: relative;
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  padding-bottom: 0.12em;
+  cursor: pointer;
+}
+
+.post-header .post-title.is-title-active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 3px;
+  background: #b45f53;
+}
