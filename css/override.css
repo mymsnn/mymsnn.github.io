@@ -340,3 +340,26 @@ hr {
 .post-content .post-hashtag:hover {
   text-decoration: underline;
 }
+
+
+/* Homepage post titles: dark by default, accent underline on interaction */
+.home .post-list .post-link,
+.home .post-list .post-link:visited {
+  color: #222;
+  text-decoration: none;
+}
+
+.home .post-list .post-link:hover,
+.home .post-list .post-link:focus,
+.home .post-list .post-link:active {
+  color: #222;
+  text-decoration-line: underline;
+  text-decoration-color: #b45f53;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 0.16em;
+}
+
+.home .post-list .post-link:focus-visible {
+  outline: 2px solid #b45f53;
+  outline-offset: 4px;
+}
