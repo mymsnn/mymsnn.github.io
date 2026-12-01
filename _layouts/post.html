@@ -55,6 +55,11 @@ layout: default
       title.addEventListener('click', function () {
         title.classList.add('is-title-active');
       });
+      document.addEventListener('click', function (event) {
+        if (!title.contains(event.target)) {
+          title.classList.remove('is-title-active');
+        }
+      });
     })();
   </script>
 
