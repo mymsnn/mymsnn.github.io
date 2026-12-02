@@ -1234,3 +1234,30 @@ README 当前说明内容包括博客定位、内容范围、站点技术栈、�
 🔗 [NVIDIA Newsroom](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex)
 
 图片：`https://i.134688.xyz/file/1796133334477_IMG_20261201_215424_347.webp`
+
+
+---
+
+## 33. 新文章：Apple Music 发布 2026 年度中国大陆最热歌曲榜（2026-12-02）
+
+- 发布目标：My MSnN（Jekyll）与 134688.xyz（Astro）两个博客。
+- My MSnN 仓库：`mymsnn/mymsnn.github.io`，分支：`master`。
+- My MSnN 文章路径：`_posts/2026-12-02-apple-music-china-mainland-top-songs.md`。
+- My MSnN 首次文章提交 SHA：`0b6fdadb34a271f8eb5c1db3754271f60b83c06a`；修正 Apple Music 链接后的文章提交 SHA：`855fa211d3137554829230a525da436c816b3ebf`。
+- Astro 仓库：`myogg/astro`，分支：`main`。
+- Astro 文章路径：`src/content/post/2026-12-02-apple-music-china-mainland-top-songs.md`。
+- Astro 首次文章提交 SHA：`64b414e7d84c31a13f36a508c9e4075c2388c457`；修正 Apple Music 链接后的文章提交 SHA：`c81365932c1018efefa0d0d66f1ca41dea9fb016`。
+- 图片：使用用户提供的 WebP 图床地址 `https://i.134688.xyz/file/1796176424173_IMG_20261202_095225_899.webp`，已嵌入两篇文章正文开头；Astro Front Matter 的 `image` 字段也指向该图片。
+- 内容依据：用户提供的新闻稿和 Apple Music 中国大陆歌单链接。正文保留用户提供的信息，未额外添加未经提供的榜单内容。
+- 标签：Apple Music、音乐、年度榜单、周杰伦。
+- 本次另发现两个博客已有 2026-12-01 的 Apple Music Replay 全球年度榜单文章；本篇为中国大陆 100 首歌单，另建独立文章，没有覆盖或修改旧文。
+- 未修改：两个博客的主题、布局、组件、CSS、导航、配置及其他文章。
+- 部署状态：文章已提交到指定分支；GitHub Pages / Cloudflare Pages 构建结果及两个网站的线上文章、图片显示均待核实。
+
+### 发布正文
+
+Apple Music 公布“2026 年度最热歌曲：中国大陆”歌单，共 100 首。歌单介绍称，中国大陆播放量最高的 100 首歌曲中，超过八成来自华语流行音乐“黄金时代”，周杰伦《晴天》《搁浅》《七里香》位列前三。
+
+🔗 [Apple Music 年度最热歌曲：中国大陆](https://music.apple.com/cn/playlist/2026-%E5%B9%B4%E5%BA%A6%E6%9C%80%E7%83%AD%E6%AD%8C%E6%9B%B2-%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/pl.2116f242f1b4424486cc60274bd50776)
+
+图片：`https://i.134688.xyz/file/1796176424173_IMG_20261202_095225_899.webp`
