@@ -1261,3 +1261,31 @@ Apple Music 公布“2026 年度最热歌曲：中国大陆”歌单，共 100 �
 🔗 [Apple Music 年度最热歌曲：中国大陆](https://music.apple.com/cn/playlist/2026-%E5%B9%B4%E5%BA%A6%E6%9C%80%E7%83%AD%E6%AD%8C%E6%9B%B2-%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/pl.2116f242f1b4424486cc60274bd50776)
 
 图片：`https://i.134688.xyz/file/1796176424173_IMG_20261202_095225_899.webp`
+
+
+---
+
+## 34. 新文章：到了这个年纪，渐渐成了送别的人（2026-12-02）
+
+- 发布目标：My MSnN（Jekyll）与 134688.xyz（Astro）两个博客。
+- My MSnN 仓库：`mymsnn/mymsnn.github.io`，分支：`master`。
+- My MSnN 文章路径：`_posts/2026-12-02-songbie-de-ren.md`。
+- My MSnN 文章提交 SHA：`62b29f01fb29c395d92e933d0156fa6cbed6dbea`。
+- Astro 仓库：`myogg/astro`，分支：`main`。
+- Astro 文章路径：`src/content/post/2026-12-02-songbie-de-ren.md`。
+- Astro 文章提交 SHA：`9782114d75ef3a48c84c419e83e3ca8cf9d79a44`。
+- 标题：到了这个年纪，渐渐成了送别的人。
+- 内容依据：用户提供的原文；保留原文四段文字及结尾爱心表情，仅添加标题、Front Matter 和标签，未擅自扩写或改写。
+- 图片：用户未提供配图，本次未添加图片。
+- 未修改：两个博客的主题、布局、组件、CSS、导航、配置及其他文章。
+- 部署状态：两篇文章均已提交至指定分支；GitHub Pages / Cloudflare Pages 构建结果及两个网站的线上显示待核实。
+
+### 发布正文
+
+到了这个年纪，渐渐发现，人生最难过的不是相聚时的离别，而是身边熟悉的人，一个接一个地老去、离开。
+
+小时候觉得老人离我们很远，后来才明白，不知不觉间，我们也成了送别他们的那一代人。
+
+每一次送别，都像是在提醒我们：岁月真的不等人。
+
+愿老人们一路走好，也愿还在身边的人，都能平安健康。❤️
