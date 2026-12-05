@@ -8,10 +8,7 @@ Google 发布 Android 18 首个测试版，为后台服务引入按进程设置�
 
 Google 计划约每两周推送一次测试版更新，目标是在 2027 年 2 月达到平台稳定阶段，届时将敲定 SDK 和 NDK 接口。路线图显示，正式版计划于 2027 年第二季度发布。
 
-<video controls playsinline preload="metadata" style="width:100%;height:auto;">
-  <source src="https://i.134688.xyz/file/1796450871964_s1m1.mp4" type="video/mp4">
-  您的浏览器不支持 HTML5 视频播放。
-</video>
+![Android 18 首个测试版](https://i.134688.xyz/file/1796451115306_Screenshot_20261205_141131_com_hihonor_photos_SlotAlbumActivity.webp)
 
 🔗 [Android Developers：The first beta of Android 18](https://developer.android.com/blog/posts/the-first-beta-of-android-18)
 
