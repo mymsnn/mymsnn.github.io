@@ -1326,3 +1326,33 @@ Pa 30 于 2013 年由一位公民科学家发现。后续研究将它与公元 1
 目前，Pa 30 仍是银河系中唯一已知的此类遗骸。这些像珍珠串一样排列的气体结块，为科学家理解这场发生在近九百年前的恒星爆炸提供了新的线索，也将成为检验 Iax 型超新星模型的重要依据。
 
 🔗 [Phys.org：Striking new images of unique supernova remnant reveal pearl-like chains](https://phys.org/news/2026-10-images-unique-supernova-remnant-reveal.html)
+
+
+---
+
+## 36. 新文章：Google 发布 Android 18 首个测试版（2026-12-05）
+
+- 发布目标：My MSnN（Jekyll）与 134688.xyz（Astro）两个博客。
+- My MSnN 仓库：`mymsnn/mymsnn.github.io`，分支：`master`。
+- My MSnN 文章路径：`_posts/2026-12-05-android-18-first-beta.md`。
+- My MSnN 文章提交 SHA：`b6f23400df372f34486bb1671714ec1fda00f113`。
+- Astro 仓库：`myogg/astro`，分支：`main`。
+- Astro 文章路径：`src/content/post/2026-12-05-android-18-first-beta.md`。
+- Astro 文章提交 SHA：`d61c7e42546de44783b084e8ebd5363153bf22cc`。
+- 标题：Google 发布 Android 18 首个测试版，计划约每两周更新一次。
+- 内容依据：用户提供的中文新闻稿；保留其主要信息和时间安排，未额外扩写。
+- 视频：使用用户提供的 MP4 地址 `https://i.134688.xyz/file/1796450871964_s1m1.mp4`，在两个版本的正文中均使用原生 HTML5 `<video controls playsinline>` 播放器直接嵌入，未改成普通下载链接。
+- 来源：Android Developers，https://developer.android.com/blog/posts/the-first-beta-of-android-18 。
+- 图片：用户未提供图片，本次未添加图片。
+- 未修改：两个博客的主题、布局、组件、CSS、导航、配置及其他文章。
+- 部署状态：两篇文章已提交到指定分支；GitHub Pages / Cloudflare Pages 构建结果及两个网站的线上文章、视频播放情况待核实。
+
+### 发布正文
+
+Google 发布 Android 18 首个测试版，为后台服务引入按进程设置的内存软上限，将无锁消息队列扩展到所有应用，并在照片选择器中加入相机入口。
+
+Google 计划约每两周推送一次测试版更新，目标是在 2027 年 2 月达到平台稳定阶段，届时将敲定 SDK 和 NDK 接口。路线图显示，正式版计划于 2027 年第二季度发布。
+
+视频：`https://i.134688.xyz/file/1796450871964_s1m1.mp4`
+
+🔗 [Android Developers：The first beta of Android 18](https://developer.android.com/blog/posts/the-first-beta-of-android-18)
