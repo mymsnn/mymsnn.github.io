@@ -1356,3 +1356,14 @@ Google 计划约每两周推送一次测试版更新，目标是在 2027 年 2 �
 视频：`https://i.134688.xyz/file/1796450871964_s1m1.mp4`
 
 🔗 [Android Developers：The first beta of Android 18](https://developer.android.com/blog/posts/the-first-beta-of-android-18)
+
+
+### 第 36 条后续修订：将 Android 18 文章视频替换为图片（2026-12-05）
+
+- 用户反馈原 MP4 文件较大、加载较慢，要求改用其提供的截图。
+- 新图片：`https://i.134688.xyz/file/1796451115306_Screenshot_20261205_141131_com_hihonor_photos_SlotAlbumActivity.webp`。
+- Astro（`myogg/astro`，`main`）：更新 `src/content/post/2026-12-05-android-18-first-beta.md`，移除 HTML5 视频播放器，改为 Markdown 图片，并设置 Front Matter 的 `image` 字段。提交 SHA：`3531ea4279a95b398f53f79b1d1602fe8bd119d7`。
+- My MSnN（`mymsnn/mymsnn.github.io`，`master`）：更新 `_posts/2026-12-05-android-18-first-beta.md`，移除 HTML5 视频播放器，改为 Markdown 图片。提交 SHA：`6cdcd3aa485484eb7df572480bd89b99ac557d14`。
+- 原 MP4 不再由这两篇文章加载；文章文字及 Android Developers 来源链接保持不变。
+- 未修改主题、布局、CSS、导航或其他文章。
+- 部署状态：替换已推送到两个指定分支；两个站点的构建及图片线上显示待核实。
