@@ -1411,3 +1411,14 @@ Google 计划约每两周推送一次测试版更新，目标是在 2027 年 2 �
 🔗 [国家空间科学数据中心：天问二号任务介绍](https://www.nssdc.ac.cn/nssdc_zh/html/task/tianwen2.html)
 
 🔗 [Tianwen-2 Mission of China's Planetary Exploration Program（任务设计论文）](https://link.springer.com/article/10.1007/s11214-026-01268-9)
+
+
+### 第 37 条补充修订：加入天问二号任务飞行流程图（2026-12-06）
+
+- 用户提供图片：`https://i.134688.xyz/file/1796548454168_11214_2026_1268_Fig2_HTML.webp`。
+- 图片放置位置：首次采样、返回舱分离及地球引力辅助的任务流程段落之后，311P 介绍段落之前。
+- 图注说明其为天问二号整体飞行流程示意图，涵盖发射、2016 HO3 交会与探测、采样、返回舱分离、地球引力辅助、后续小天体飞掠及抵达 311P；注明来源为 Zhang 等发表于 *Space Science Reviews*（2026）的任务论文 Fig. 2。
+- Astro（`myogg/astro`，`main`）：`src/content/post/2026-12-06-tianwen-2-asteroid-sampling.md`，提交 SHA：`4efcc92879a9798be4f540b464914b87bdcaf6aa`。
+- My MSnN（`mymsnn/mymsnn.github.io`，`master`）：`_posts/2026-12-06-tianwen-2-asteroid-sampling.md`，提交 SHA：`6a0327d343be2607626325dc60a671e659d602ea`。
+- 未修改文章其他段落、博客主题或布局。
+- 部署状态：文件已提交；线上图片显示及部署状态待核实。
