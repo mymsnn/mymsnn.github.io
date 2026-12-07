@@ -1422,3 +1422,36 @@ Google 计划约每两周推送一次测试版更新，目标是在 2027 年 2 �
 - My MSnN（`mymsnn/mymsnn.github.io`，`master`）：`_posts/2026-12-06-tianwen-2-asteroid-sampling.md`，提交 SHA：`6a0327d343be2607626325dc60a671e659d602ea`。
 - 未修改文章其他段落、博客主题或布局。
 - 部署状态：文件已提交；线上图片显示及部署状态待核实。
+
+
+---
+
+## 38. 新文章：Telegram 上线账号恢复申诉页面（2026-12-07）
+
+- 发布目标：My MSnN（Jekyll）与 134688.xyz（Astro）两个博客。
+- My MSnN 仓库：`mymsnn/mymsnn.github.io`，分支：`master`。
+- My MSnN 文章路径：`_posts/2026-12-07-telegram-account-recovery-page.md`。
+- My MSnN 文章提交 SHA：`3232062c9644967d6ac4976101331d0648c12682`。
+- Astro 仓库：`myogg/astro`，分支：`main`。
+- Astro 文章路径：`src/content/post/2026-12-07-telegram-account-recovery-page.md`。
+- Astro 文章提交 SHA：`be5480b10c27b43b94073045218e72d88e1c473f`。
+- 标题：Telegram 上线账号恢复申诉页面。
+- 内容依据：用户提供的消息稿；按两个博客各自的 Front Matter 格式发布，未添加图片。
+- 官方恢复页面：https://telegram.org/restore
+- 消息来源：Telegram Info，https://t.me/tginfo/4465
+- 未修改：两个博客的主题、布局、组件、CSS、导航、配置及其他文章。
+- 部署状态：文章已提交至指定分支；GitHub Pages / Cloudflare Pages 构建结果及两个网站的线上文章显示待核实。
+
+### 发布正文
+
+Telegram 官网近日上线了账号恢复页面，供账号被他人盗用、或因其他原因失去账号访问权限的用户提交申诉。
+
+用户打开恢复页面后，系统会逐步询问相关情况，并引导用户将申诉提交给 Telegram 管理团队。
+
+Telegram 建议，用户尽量使用平时登录该账号时常用的设备和网络连接填写申诉信息，以便平台更准确地核实情况，并加快处理。
+
+**官方恢复页面：**  
+https://telegram.org/restore
+
+**消息来源：** Telegram Info  
+https://t.me/tginfo/4465
