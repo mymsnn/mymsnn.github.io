@@ -12,3 +12,5 @@ tags: [诗词, 故人, 时光]
 如今独自忆春秋。
 
 </div>
+
+<p align="center"><img src="https://i.134688.xyz/file/1796690698330_1796690660586.webp" alt="故人心头过" style="max-width: 100%; height: auto; border-radius: 8px;"></p>
