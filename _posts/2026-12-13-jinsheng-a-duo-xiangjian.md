@@ -82,3 +82,12 @@ tags: [音乐, 歌词, 原创]
     您的浏览器暂不支持音频播放。
   </audio>
 </div>
+
+
+<p style="text-align: center; margin: 1.5rem auto 0.5rem; color: #888; font-size: 0.9rem;">重新编曲版</p>
+<div style="max-width: 680px; margin: 0 auto 2rem; text-align: center;">
+  <audio controls preload="none" style="width: 100%;">
+    <source src="https://i.134688.xyz/file/1797169748820_%E4%BB%8A%E7%94%9F%E5%95%8A%EF%BC%8C%E5%A4%9A%E7%9B%B8%E8%A7%81__1_.mp3" type="audio/mpeg">
+    您的浏览器暂不支持音频播放。
+  </audio>
+</div>
