@@ -311,6 +311,12 @@ hr {
   font-size: calc(1rem + 1px);
 }
 
+/* Reduce chapter heading size in article pages */
+.post-content h2 {
+  font-size: 1.25em;
+  line-height: 1.35;
+}
+
 /* Slightly smaller titles in the homepage post list */
 .home .post-list .post-link {
   font-size: 1.4rem;
