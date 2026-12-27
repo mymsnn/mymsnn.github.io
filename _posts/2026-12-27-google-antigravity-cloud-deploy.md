@@ -27,7 +27,7 @@ Google Antigravity 最近开放了一个很实用的新能力：直接把 AI 对
 
 这次最受关注的，是 Google Cloud Starter Tier 提供的免费部署额度。
 
-符合条件的个人 Google AI Pro 或 Google AI Ultra 账号，可以使用一个免绑信用卡的 Starter Tier 项目，最多运行 10 个免费应用。这个额度是按项目计算的，并非每个账号都能无限创建。
+符合条件的个人 Google AI Pro 或 Google AI Ultra 账号，可以使用一个免绑信用卡的 Starter Tier 项目，最多运行 10 个免费应用。这 10 个应用名额由同一个 Starter Tier 项目提供，并且会与 Google AI Studio 等支持该免费层的 Google 工具共享，并不是每个工具都能各自再获得 10 个名额。
 
 需要注意几个限制：
 
