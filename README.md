@@ -127,6 +127,12 @@ Some posts may record a day, some may preserve a memory, and others may share a 
 
 Thanks for visiting **好柿花生**.
 
-## Content Use
+## Content License
 
-Original articles and other original works by the author are governed by **JX NC 1.0 — Jiang Xiaoxiao NonCommercial 1.0（姜小小非商业性使用 1.0 许可协议）**. They may be read, copied, reposted, shared, and distributed for non-commercial purposes without attribution or a source citation. **Commercial use is prohibited.** Third-party content and software remain under their respective licenses. See [CONTENT-LICENSE.md](CONTENT-LICENSE.md).
+**JX NC 1.0**  
+Jiang Xiaoxiao NonCommercial 1.0  
+姜小小非商业性使用 1.0 许可协议
+
+允许非商业目的转载、复制、分享和传播，无需署名或注明出处。禁止任何商业用途。
+
+See [CONTENT-LICENSE.md](CONTENT-LICENSE.md). Third-party content and software remain under their respective licenses.
