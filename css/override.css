@@ -594,3 +594,11 @@ hr {
 .copyright-page {
   text-align: left;
 }
+
+
+/* Copyright page title: one size smaller and bold */
+body:has(.copyright-page) .post-title,
+body:has(.copyright-page) .page-heading {
+  font-size: 1.75rem;
+  font-weight: 700;
+}
