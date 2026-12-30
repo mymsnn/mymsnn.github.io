@@ -17,19 +17,15 @@ This site is a personal space, not a publication with a fixed schedule or a narr
 ## What This Blog Is About
 
 ### Life and Personal Notes
-
 Everyday experiences, small discoveries, reflections, and thoughts that are worth writing down.
 
 ### Memories and Stories
-
 Stories about earlier years, old friends, family, familiar places, and the details that make up a personal history.
 
 ### Technology and the Internet
-
 Interesting websites, software, open-source projects, digital tools, and practical experiments. These posts are personal notes and observations rather than official documentation.
 
 ### Books, Music, and Other Discoveries
-
 Things read, heard, watched, or found online that leave a lasting impression.
 
 There is no requirement to cover every topic, follow trends, or publish on a schedule. Posts are written when there is something worth keeping.
@@ -133,4 +129,4 @@ Thanks for visiting **好柿花生**.
 
 ## Content Use
 
-Original blog articles and other original works may be freely shared, redistributed, and adapted for non-commercial purposes without a requirement for attribution. Commercial use requires the author's separate permission. Third-party content and software remain under their respective licenses. See [CONTENT-LICENSE.md](CONTENT-LICENSE.md).
+Original articles and other original works by the author are governed by **JX NC 1.0 — Jiang Xiaoxiao NonCommercial 1.0（姜小小非商业性使用 1.0 许可协议）**. They may be read, copied, reposted, shared, and distributed for non-commercial purposes without attribution or a source citation. **Commercial use is prohibited.** Third-party content and software remain under their respective licenses. See [CONTENT-LICENSE.md](CONTENT-LICENSE.md).
