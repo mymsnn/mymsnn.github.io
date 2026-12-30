@@ -10,12 +10,12 @@ layout: default
   {{ content }}
 
   {%- if site.posts.size > 0 -%}
-    <h2 class="post-list-heading">{{ page.list_title | default: "Posts" }}</h2>
     <ol class="post-list indi-post-list">
       {%- for post in site.posts -%}
         {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
         <li class="indi-post-item">
-          <span class="indi-post-number" aria-hidden="true">{{ forloop.index }}</span>
+          {%- assign post_number = site.posts.size | minus: forloop.index0 -%}
+          <span class="indi-post-number" aria-hidden="true">{{ post_number }}</span>
           <div class="indi-post-main">
             <h3 class="indi-post-title">
               <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
