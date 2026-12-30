@@ -498,3 +498,8 @@ hr {
     font-size: 0.72rem;
   }
 }
+
+.home .indi-post-title .post-link {
+  font-size: inherit;
+  font-weight: inherit;
+}
