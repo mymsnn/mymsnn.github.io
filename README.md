@@ -130,3 +130,7 @@ A personal blog does not need to be busy to be meaningful.
 Some posts may record a day, some may preserve a memory, and others may share a useful discovery. The point is to leave a small, honest record of things that might otherwise be forgotten.
 
 Thanks for visiting **好柿花生**.
+
+## Content Use
+
+Original blog articles and other original works may be freely shared, redistributed, and adapted for non-commercial purposes without a requirement for attribution. Commercial use requires the author's separate permission. Third-party content and software remain under their respective licenses. See [CONTENT-LICENSE.md](CONTENT-LICENSE.md).
