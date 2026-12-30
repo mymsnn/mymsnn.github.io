@@ -508,3 +508,26 @@ Astro 文章同时将该地址设置为 front matter 的 `image` 封面字段。
 - 两个仓库的文章文件均已成功提交。
 - GitHub 文件内容尚待回读核对。
 - 两站线上部署及页面显示状态：尚未验证。
+
+
+## 2026-12-30：发布随笔《逛博客时发现的一句话》
+
+### 发布文件与提交
+
+- My MSnN：`_posts/2026-12-30-guang-bo-ke-shi-fa-xian-de-yi-ju-hua.md`
+  - 仓库：`mymsnn/mymsnn.github.io`
+  - 分支：`master`
+  - 提交：`1907067ce864f5c0daa96189d3c2ec2a339d9bab`
+- Astro 博客：`src/content/post/2026-12-30-guang-bo-ke-shi-fa-xian-de-yi-ju-hua.md`
+  - 仓库：`myogg/astro`
+  - 分支：`main`
+  - 提交：`25ff4ec171862b682a45ff235953f6ced3c5b719`
+- Moon 博客：GitHub Issue [#29](https://github.com/myogg/moon/issues/29)
+  - 仓库：`myogg/moon`
+  - 分类标签：`日记`
+
+### 核对与部署状态
+
+- Astro 与 My MSnN 文章文件已回读核对，标题、日期、标签和正文均存在。
+- Moon Issue #29 已回读核对，标题、正文和 `日记` 标签均存在。
+- 三个站点的线上构建、部署和页面显示状态：尚未验证。
