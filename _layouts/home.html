@@ -11,22 +11,30 @@ layout: default
 
   {%- if site.posts.size > 0 -%}
     <h2 class="post-list-heading">{{ page.list_title | default: "Posts" }}</h2>
-    <ul class="post-list">
+    <ol class="post-list indi-post-list">
       {%- for post in site.posts -%}
-      <li>
         {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-        <span class="post-meta">{{ post.date | date: date_format }}</span>
-        <h3>
-          <a class="post-link" href="{{ post.url | relative_url }}">
-            {{ post.title | escape }}
-          </a>
-        </h3>
-        {%- if site.show_excerpts -%}
-          {{ post.excerpt }}
-        {%- endif -%}
-      </li>
+        <li class="indi-post-item">
+          <span class="indi-post-number" aria-hidden="true">{{ forloop.index }}</span>
+          <div class="indi-post-main">
+            <h3 class="indi-post-title">
+              <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+            </h3>
+            {%- if site.show_excerpts -%}
+              <div class="indi-post-excerpt">{{ post.excerpt }}</div>
+            {%- endif -%}
+          </div>
+          <div class="indi-post-meta">
+            {%- if post.categories and post.categories.size > 0 -%}
+              <span class="indi-post-category">{{ post.categories | first | escape }}</span>
+            {%- elsif post.tags and post.tags.size > 0 -%}
+              <span class="indi-post-category">{{ post.tags | first | escape }}</span>
+            {%- endif -%}
+            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: date_format }}</time>
+          </div>
+        </li>
       {%- endfor -%}
-    </ul>
-    <p class="rss-subscribe">subscribe <a href="{{ '/feed.xml' | relative_url }}">via RSS</a></p>
+    </ol>
+    <p class="rss-subscribe">订阅 <a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
   {%- endif -%}
 </div>
