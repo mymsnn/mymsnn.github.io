@@ -531,3 +531,64 @@ Astro 文章同时将该地址设置为 front matter 的 `image` 封面字段。
 - Astro 与 My MSnN 文章文件已回读核对，标题、日期、标签和正文均存在。
 - Moon Issue #29 已回读核对，标题、正文和 `日记` 标签均存在。
 - 三个站点的线上构建、部署和页面显示状态：尚未验证。
+
+---
+
+## 2026-12-30：统一三个博客的原创内容使用说明
+
+### 已提交文件与提交
+
+- Astro（`myogg/astro`，`main`）
+  - `CONTENT-LICENSE.md`：`c36aaa37aca80f8ed5163c9d64c6c1d699d183f5`
+  - `src/pages/copyright.astro`：`9c6979a5e409798133123439bac21c5545ae7261`
+  - `src/components/footer.astro`：`03c4e7410ca671e560ca9594a80e1e7e1f74433f`
+  - `README.md`：`6424431c7f8322879455227bb830f7e50568e073`
+- 好柿花生（`mymsnn/mymsnn.github.io`，`master`）
+  - `CONTENT-LICENSE.md`：`533364e8fa6184ca008386d4a88bea6a80f0c268`
+  - `copyright.md`：`c6acad4eea2ce1ba57ef9b775c0aa0c7227d1ad8`
+  - `_config.yml`：`7240e13d892f9f41f63bda6260e698f3ae63c325`
+  - `README.md`：`a1684446c99d2776a020768eea9b4bd5d7957adf`
+- Moon（`myogg/moon`，`master`）
+  - `CONTENT-LICENSE.md`：`8ec922f1101306b5d23a8e0f928c9a7784805d9b`
+  - `site-theme/src/pages/copyright.astro`：`7f79766c531a2ee5f69c1ed0b061ad8fa812f0e9`
+  - `config.toml`：`9b1e009478e45d8621816e422f7352a3fbeb625b`
+  - `main.py`：`d938e643ce7ee16c0cbd4175474a903f4a6e3d7a`
+  - `README.md`：`f6a99c8eaffa0e4014b253cae95531223c0b6957`
+
+### 确认的内容授权原则
+
+仅适用于各博客作者本人拥有权利的原创文章、文字及原创作品：
+
+- 允许非商业目的的阅读、转载、分享、传播和改编。
+- 不要求事先征求许可，不强制要求署名或注明出处。
+- 商业用途或商业盈利须事先取得作者单独许可。
+- 第三方文章、引用/转载内容、图片、字体、主题、程序、插件等仍遵循各自权利人的许可。
+
+### 许可证边界
+
+- Astro 根目录 Apache 2.0 未修改，仍用于其原有软件项目范围。
+- Moon 根目录 MIT（版权行仍为 2021 yihong）未修改；generator 目录的上游许可证未修改。
+- 好柿花生未添加覆盖全仓库的通用软件许可证。
+- 三个仓库均新增独立的 `CONTENT-LICENSE.md`，网站新增“内容使用说明”页面或导航入口。
+- Moon README 生成脚本中的旧表述“随意转载，无需署名”已替换为更清晰的非商业授权说明，避免下一次生成时恢复旧文字。
+
+### 核对与部署状态
+
+- 新增的内容说明文件和网站页面已通过 GitHub 文件接口回读核对。
+- Astro 页脚已增加内容说明入口；好柿花生导航已增加页面入口；Moon 菜单已增加页面入口。
+- 好柿花生 GitHub Pages 部署工作流已启动，查询时仍为 pending。
+- Astro 构建工作流的 push 触发分支当前只包含 `feat/og-default-cover`，未包含 `main`；未发现本次主分支提交触发构建。
+- Moon Pages 工作流由 Issue 事件或手动触发；本次提交未触发新部署。
+- 三个线上页面均未能通过当前网页访问工具确认，线上显示状态仍为待验证。
+
+### 后续事项
+
+- 检查好柿花生本次 GitHub Pages 构建是否成功。
+- 手动运行 Astro 构建/部署流程，并手动运行 Moon 的 Pages 部署工作流。
+- 部署后逐一访问三个站点的 `/copyright/` 页面，确认导航/页脚链接、中文排版和移动端显示。
+- 如果后续调整版权声明，继续只调整原创内容授权，不覆盖上游代码、字体、图片或其他第三方许可。
+
+### 来源
+
+- 本次对话中用户确认的授权意愿，2026-12-30。
+- 三个 GitHub 仓库默认分支文件及 GitHub Actions 工作流，核对日期：2026-12-30。
