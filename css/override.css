@@ -503,3 +503,20 @@ hr {
   font-size: inherit;
   font-weight: inherit;
 }
+
+
+/* Homepage refinement: hide the English subtitle */
+.custom-site-header .site-description {
+  display: none !important;
+}
+
+/* Preserve the original brown underline interaction on homepage links */
+.home .indi-post-title .post-link:hover,
+.home .indi-post-title .post-link:focus,
+.home .indi-post-title .post-link:active {
+  color: #222;
+  text-decoration-line: underline;
+  text-decoration-color: #b45f53;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 0.16em;
+}
