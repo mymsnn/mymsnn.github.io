@@ -588,3 +588,9 @@ hr {
     font-size: 0.88rem;
   }
 }
+
+
+/* Copyright page text alignment */
+.copyright-page {
+  text-align: left;
+}
