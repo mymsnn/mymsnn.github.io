@@ -602,3 +602,71 @@ body:has(.copyright-page) .page-heading {
   font-size: 1.75rem;
   font-weight: 700;
 }
+
+
+/* Homepage: right sidebar for introduction and tags (desktop only) */
+@media screen and (min-width: 801px) {
+  .home .home-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 205px;
+    gap: 32px;
+    align-items: start;
+  }
+
+  .home .home-main {
+    min-width: 0;
+  }
+
+  .home .home-sidebar {
+    min-width: 0;
+    padding-left: 22px;
+    border-left: 1px solid #e9e7e4;
+  }
+
+  .home .sidebar-section + .sidebar-section {
+    margin-top: 28px;
+  }
+
+  .home .sidebar-heading {
+    margin: 0 0 10px;
+    color: #333;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+
+  .home .sidebar-section p {
+    margin: 0;
+    color: #666;
+    font-size: 0.88rem;
+    line-height: 1.8;
+  }
+
+  .home .sidebar-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 7px;
+  }
+
+  .home .sidebar-tag,
+  .home .sidebar-tag:visited {
+    color: #777;
+    font-size: 0.82rem;
+    line-height: 1.6;
+    text-decoration: none;
+  }
+
+  .home .sidebar-tag:hover,
+  .home .sidebar-tag:focus-visible {
+    color: #222;
+    text-decoration: underline;
+    text-decoration-color: #b45f53;
+    text-underline-offset: 3px;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .home .home-sidebar {
+    display: none;
+  }
+}
